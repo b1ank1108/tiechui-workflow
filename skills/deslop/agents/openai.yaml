@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deslop"
+  short_description: "提交前清理 diff 里的冗余代码和废话注释"
+policy:
+  allow_implicit_invocation: false

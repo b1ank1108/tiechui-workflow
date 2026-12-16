@@ -1,0 +1,5 @@
+interface:
+  display_name: "Implement"
+  short_description: "按任务卡分批派活并统一集成测试，凭证据勾选"
+policy:
+  allow_implicit_invocation: false

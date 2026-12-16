@@ -1,0 +1,7 @@
+references/
+.DS_Store
+.verify/
+.worktrees/
+__pycache__/
+/docs/
+/tests/

@@ -1,0 +1,5 @@
+interface:
+  display_name: "New Task"
+  short_description: "入口：分流到只读回答、预览、小任务、大任务、修 bug、改设计"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Clarify"
+  short_description: "用文字加字母选项分轮追问大需求，产出可直接执行的任务卡"
+policy:
+  allow_implicit_invocation: false

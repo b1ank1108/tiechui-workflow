@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Workflow"
+  short_description: "接入项目：写规则块和项目约定，生成验证说明"
+policy:
+  allow_implicit_invocation: false

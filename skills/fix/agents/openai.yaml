@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fix"
+  short_description: "先复现再定位根因，用同一个复现证明修好"
+policy:
+  allow_implicit_invocation: false

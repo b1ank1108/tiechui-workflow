@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unslop"
+  short_description: "把 AI 腔改成直白的说法"
+policy:
+  allow_implicit_invocation: false

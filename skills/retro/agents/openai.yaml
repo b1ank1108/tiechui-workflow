@@ -1,0 +1,5 @@
+interface:
+  display_name: "Retro"
+  short_description: "读你近期发给各 agent 的输入（已脱敏），归纳反复出现的问题并给出该改哪里"
+policy:
+  allow_implicit_invocation: false
