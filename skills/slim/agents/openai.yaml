@@ -1,0 +1,5 @@
+interface:
+  display_name: "Slim"
+  short_description: "盘点项目里 agent 每次都要读的文字和实际读取次数，能变成检查或脚本的就变，过时和复述代码的删，放错位置的挪走"
+policy:
+  allow_implicit_invocation: false

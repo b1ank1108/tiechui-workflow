@@ -21,6 +21,8 @@ Read this before reviewing a change for tiechui-workflow. You did not write this
 
 ## What counts as a finding
 
+Review skeptically and report only what changes the outcome: a bug, a behavior regression, a requirement missed or done wrong, a security problem, or a pattern the next agent will copy (a workaround, a suppression, a type escape, a compatibility shim). A style preference, a naming taste, or anything a formatter or linter already enforces is not a finding, however confident you are. Two findings that rest on the same cause are one.
+
 A finding names `file:line`, quotes the hunk, says what goes wrong, and carries its proof: a command you ran with the output it printed, or the exact path through the code. Label it 实测 when you ran it and 推断 when you read it. Leave out what you cannot pin to a line.
 
 ## Report
