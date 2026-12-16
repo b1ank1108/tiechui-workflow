@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ambition"
+  short_description: "读代码和提交历史，给出几条有野心的提示词（提速 100 倍、删一半代码等），每条带防作弊的验证"
+policy:
+  allow_implicit_invocation: false

@@ -37,6 +37,7 @@ Once confirmed, write the restatement to `<repo>/.verify/<slug>/restatement.md`,
 ## 5. Prove
 
 - The same reproduction: **fails before, passes after**. Paste both raw outputs.
+- When the bug broke a general rule rather than one input (an ordering, a range, a round trip, an idempotent call, a count that must balance) and the stack has a property-testing library, also write the rule as a property test over generated inputs. It must fail on the code before the fix and pass after; show both runs.
 - If the fact took deep digging to establish, propose a cheap always-on signal (log, assertion, doctor item) so it is visible next time.
 
 ## 6. Commit

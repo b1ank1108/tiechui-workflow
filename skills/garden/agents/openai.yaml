@@ -1,0 +1,5 @@
+interface:
+  display_name: "Garden"
+  short_description: "按时间窗口读提交历史，一次做完加固、精简和防扩散：修过的 bug 变属性测试、删冗余、把反复出现的坏写法变成检查"
+policy:
+  allow_implicit_invocation: false
