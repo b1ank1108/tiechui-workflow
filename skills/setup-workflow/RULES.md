@@ -12,7 +12,7 @@ Docs have three layers:
 
 Precedence on conflict: the user's message this turn > the current task card > `docs/design/`.
 
-1. Before writing code, restate in your own words: goal, acceptance criteria, out of scope, expected change. With no confirmed task card, wait for the user's ok. Then work in a git worktree (`.worktrees/<slug>` on branch `task/<slug>`) through verification.
+1. For any request that changes files, typed as a command or not, first read and follow `new-task/SKILL.md` in your tool's skills directory. Without it: restate goal, acceptance criteria, out of scope, expected change; recommend parallel subagents when parts touch disjoint files; with no confirmed task card, wait for the user's ok. Then work in `.worktrees/<slug>` on branch `task/<slug>` through verification.
 2. A confirmed task card or restatement authorizes work through verification. Stop to ask only before: push, force-push, merge to trunk, deploy, data deletion, writes to a store other people use, external messages, and edits to the card's 目标/验收标准/不做. If running something can answer a question, run it.
 3. Ask the user in plain text: numbered questions, each with lettered options, `a` being your recommendation. Never call a question tool.
 4. When a design or decision changes: docs first, then code. The old content moves to `docs/archive/`; old and new never sit side by side.

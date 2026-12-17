@@ -92,7 +92,7 @@ The user's message this turn > the current task card > `docs/design/`. `docs/arc
 
 ## Always-pause list
 
-Stop and ask the user before: push, force-push, merge to trunk, deploy, data deletion, writes to a store other people use, external messages, and edits to the card's 目标/验收标准/不做. Once a card or restatement is confirmed, nothing else gets asked.
+Stop and ask the user before: push, force-push, merge to trunk, deploy, data deletion, writes to a store other people use, external messages, and edits to the card's 目标/验收标准/不做. Once a card or restatement is confirmed, nothing else gets asked, and a turn never ends on a report whose next step is already decided: start that step in the same turn. End a turn only to wait for a running worker or for a user decision.
 
 ## Asking the user
 
@@ -104,7 +104,7 @@ Every question is plain text in the reply. Never call a question tool (`AskUserQ
 - Open the round with how to reply.
 
 ```
-第 1 轮，共 2 题。回复示例：1a 2c；只回 ok 表示全选 a。
+第 1 轮，共 2 题。回复示例：1a 2c；没回的题按 a，只回 ok 表示全选 a。
 
 **1. 数据存在哪**
 决定要不要后端，也决定换设备后还能不能看到同一份账。
@@ -124,9 +124,9 @@ Every question is plain text in the reply. Never call a question tool (`AskUserQ
 **Reading the reply.** The user answers in shorthand such as `1b；2a 但是要单独建 worktree；3 再讨论`:
 
 - Text after a letter amends that option. Open your next message with the decision as amended, so a misreading surfaces at once.
-- `再讨论`, a counter-question, or a number left out keeps that question open. Answer what was asked, then ask it again next round with what you learned.
+- `再讨论` or a counter-question keeps that question open. Answer what was asked, then ask it again next round with what you learned.
+- A bare letter answers question 1. A question the reply leaves out takes `a`; say so in the opening line. The exception is a question on the always-pause list: it stays open until answered.
 - A `默认决定` the reply does not mention is accepted.
-- Never read silence on a question as `a`. Only a bare `ok` means all `a`.
 
 A plain confirmation (a restatement, a finished card) needs no options: end with what to reply, such as `回 ok 开工`.
 
@@ -185,6 +185,7 @@ Heading meanings: 目标 = goal, 验收标准 = acceptance criteria (each with i
 - **A step's proof is fast**: one test file or filter, or a type check, from the fast tier of `how-to-verify.md` Gates. A proof that needs the running app, a browser, or a shared resource starts with `集成后：` and is run once by the orchestrator after the step is merged.
 - **A checked box means the evidence exists.** When checking, append `→ <commit SHA or path under .verify/>` to the same line. Progress is derived from the checkboxes. Never narrate progress anywhere else.
 - **Only the orchestrating agent edits the card.** Workers report and never touch it, so parallel branches cannot conflict on it. A commit cannot contain its own SHA, so card edits get their own commit (`docs(card): check S2`).
+- **`（冲刺）` items.** An acceptance item may carry `（冲刺）` after its number; an `/ambition` target always does. Its number is a ceiling, not a gate: the item is checked when its floor holds (every 不做 and unchanged behavior intact, every other proof passing), with the measured result against baseline appended, even when it did not move. Falling short is reported at landing, never a card edit or a question of its own.
 - One card describes one thing. When scope changes, edit the card and append a line to `变更记录`.
 
 ## Mechanical checks

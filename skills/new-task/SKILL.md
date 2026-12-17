@@ -47,18 +47,23 @@ Post this restatement (in Chinese) and **wait for the user's ok before creating 
 **验收**：<what done looks like and how it will be proven>
 **不做**：<what you will not touch>
 **预计改动**：<the smallest change, where, and roughly how many lines>
+**执行**：<who builds it, see below>
 
 回 ok 开工。
 ```
 
 Carry over every name, number, unit, version, and "don't" the user gave, word for word, into 目标, 验收, or 不做; a dropped detail is the most common reason a finished task gets redone.
 
+**执行**: when the change splits into two or more parts whose files do not overlap, write `a. 派子 agent 并行（<part>；<part>），我审查（推荐）  b. 我自己做`; otherwise `我自己做`. A bare ok takes `a`. A named agent (`ok，交给 codex`) is used only when it is installed on this machine.
+
 A refactor's 验收 is unchanged behavior: name the test that pins the current behavior, and write that test first when none exists.
 
 Once the user confirms (confirming authorizes running through verification):
 
 1. Write the confirmed restatement to `<repo>/.verify/<slug>/restatement.md`. Set up and bootstrap `<repo>/.worktrees/<slug>` on branch `task/<slug>` per [DOCS.md](./DOCS.md) "Worktree isolation", and do all edits, tests, and commits inside that worktree.
-2. Build per [WORKER.md](./WORKER.md) "How to build", with the restatement as your brief. Do nothing the restatement does not cover. Note issues you notice along the way and report them at the end.
+2. Build what the restatement covers, nothing more; note issues you notice along the way and report them at the end.
+   - **Yourself**: per [WORKER.md](./WORKER.md) "How to build", with the restatement as your brief.
+   - **Subagents or a named agent**: one worker per part, each in a sibling worktree `<repo>/.worktrees/<slug>-<n>` on `task/<slug>-<n>` from `task/<slug>`. Its brief opens with `Read <absolute path of WORKER.md> before anything else.`, then gives the restatement file, the part, the files it may write, the other parts running alongside, and the proof. Review and merge each return as `../implement/SKILL.md` steps 5–6 describe; workers never merge.
 3. Before committing, read `../deslop/SKILL.md`, clean the diff, and commit on `task/<slug>`.
 4. When done, read `../verify/SKILL.md` and run it inside the worktree, with the restatement file as the acceptance basis. Verification depth follows risk signals, not line counts.
 

@@ -99,6 +99,8 @@ Retry by cause: smaller scope after a context limit; the same brief after a drop
 | Situation | Action |
 |---|---|
 | A question answerable by running something | Try it and let the result decide. Don't ask. |
+| A `（冲刺）` target out of reach | Keep going while the floor holds and a measured lever remains in scope. Then check the item with the measured result and report where it stuck and what removing that would cost. Don't ask. |
+| An issue found along the way that this card does not need | Add it to `docs/backlog.md` with its measured payoff, and mention it in the next report. Don't ask. |
 | A reversible technical call (library, approach) that leaves 目标/验收标准/不做 intact | Decide, append a line to `变更记录` (decision, reason, evidence), continue |
 | The same kind of deviation twice, or the same step failing two retries | Stop that segment, re-split the plan, record it in `变更记录` |
 | Touches 目标/验收标准/不做, the card conflicts with `docs/design`, or the action is on the always-pause list | **Stop.** Explain the conflict, propose a concrete card edit, wait for the user. |

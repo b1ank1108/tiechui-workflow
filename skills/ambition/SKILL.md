@@ -52,7 +52,7 @@ Each prompt stands alone: the user pastes it into a new session or hands it to `
 - 测试只读：不许修改、跳过或删除现有测试或放宽断言来让结果通过。
 - <the dimension's own proof: before/after table, fails-before-passes-after, minimal counterexample, a check that fails on a deliberate violation>
 - <what must not change: user-visible behavior, public API, data>
-- 到不了目标就停，说清卡在哪、拿掉它要付出什么。只报实测数字。
+- 目标是冲刺线：到不了不停，守住不变项和证明，做到能做到的最好；收尾报告实测数字、卡在哪、拿掉它要付出什么。
 ```
 
 The ask is ambitious; the rest is strict. A prompt without a baseline and an unfakeable proof is not done.
@@ -74,4 +74,4 @@ The ask is ambitious; the rest is strict. A prompt without a baseline and an unf
 - <dimension>：<why not, one line>
 ```
 
-End with one question in the DOCS.md format: which prompt to run now through `/new-task` (each as an option, the strongest as `a`), or none. An answer starts it as an ordinary request, so the restatement or the clarify interview still comes before any change.
+End with one question in the DOCS.md format: which prompt to run now through `/new-task` (each as an option, the strongest as `a`), or none. An answer starts it as an ordinary request, so the restatement or the clarify interview still comes before any change; its target becomes a `（冲刺）` acceptance item (DOCS.md "Task card template").
