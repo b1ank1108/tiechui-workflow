@@ -7,6 +7,7 @@ For a request to tidy `docs/backlog.md` or to pick work from it. Nothing is edit
    - **已完成**: the code already does it. Cite the commit or `file:line`.
    - **过时**: the code or design it refers to is gone, or `docs/design/` now says otherwise.
    - **重复**: the same thing as another entry. Name which one survives.
+   - **不值得做**: still true, but its payoff no longer covers its cost, or the condition it waits on has not appeared in the 90 days or more since its date. Give the reason.
    - **需先定设计**: it needs a decision only the user can make. It goes through `../clarify/SKILL.md` one day.
    - **可做**: clear enough to become a task.
 3. **Group the 可做 entries into candidate cards**: entries that touch the same module and can share one acceptance run belong together. For each candidate give a slug, its entries, and the paths it would write. Candidates with disjoint paths can run at the same time, within Isolation's `并行上限`; say which.

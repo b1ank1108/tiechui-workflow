@@ -22,7 +22,7 @@ docs/
 │   ├── design/
 │   ├── decisions/
 │   └── tasks/
-└── backlog.md                  Issues found along the way but not handled; later work
+└── backlog.md                  Issues found along the way but not handled; one line each: YYYY-MM-DD, the issue, its payoff
 <repo>/.verify/<slug>/          Verification evidence: screenshots, logs, command output, gate results (gitignored)
 <repo>/.worktrees/<slug>/       Per-task git worktrees (gitignored)
 ```
